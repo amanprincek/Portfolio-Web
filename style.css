@@ -1,0 +1,199 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: rgb(255, 254, 253);
+}
+
+body{
+    background-color: #28292c;
+    color: #a0a0a0;
+    line-height: 1.6;
+}
+
+.main{
+    display: grid;
+    max-width: 1200px;
+    grid-template-columns: 350px 1fr;
+    padding-top: 30px;
+    gap: 40px;
+    margin: auto;
+}
+
+.side-content{
+    height: 90vh;
+    background-color: rgb(38, 37, 40);
+    border: 1px solid rgb(33, 31, 35);
+    border-radius: 16px;;
+}
+
+.main-content{
+    /* height: 90vh; */
+    background-color: rgb(38, 37, 40);
+    padding-top: 5px;
+    border: 1px solid rgb(50, 49, 51);
+    border-radius: 16px;
+}
+
+
+/* profile styling */
+.profile{
+    text-align: center;
+    padding-top: 20px;
+}
+
+.profile img{
+    padding: 0.5px;
+    height: 110px;
+    width: 110px;
+    border: 1px solid rgb(29, 19, 19);
+    border-radius: 50%;
+}
+
+.profile h2{
+     font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #efefef;
+}
+
+.profile p{
+    display: inline-block;
+    background-color: rgb(26, 25, 25);
+    border-radius: 10px;
+    border: 1px solid rgb(30, 31, 28);
+    /* 5px -- from up and 15px-->from left and right */
+    padding: 5px 15px;  
+    color: rgb(255, 235, 106);
+    margin-top: 10px;
+    font-size: 0.8rem;
+    
+}
+
+
+/* Contact styling */
+.contact{
+    border-top:3px solid  rgb(98, 89, 108);
+    border-radius: 5px;
+    margin: 20px;
+    padding: 20px;
+}
+
+.label{
+    color: rgb(117, 115, 109);
+}
+   
+.value{
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+
+/* Social Styling */
+.social{
+    border-top:3px solid  rgb(98, 89, 108);
+    border-radius: 5px;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;    
+}
+
+.social img{
+    filter: grayscale(1) invert(0.7);
+    height: 30px;
+    width: 30px;
+    margin: 5px;
+    transition: filter 0.5s ease ;
+    transition: height 0.8s ease;
+    transition: width 0.8s ease;
+
+}
+.social img:hover{
+    filter: grayscale(0) invert(0);
+    width: 45px;
+
+}
+
+#navigation{
+    padding: 30px 40px;
+    border-bottom: 3px solid #3a3a3a;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    
+}
+nav a{
+    text-decoration: none;
+    color: #dad7cf;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+nav a:hover{
+    color: #ffbf00 ;
+}
+.active{
+    color: #ffbf00;
+}
+
+
+.heading{
+    color: #c0c0c0;
+    font-size: 1.5rem;
+    margin-bottom: 3px;
+    margin-left: 25px;
+}
+
+.line{
+    width: 50px;
+    height: 4px;
+    background-color: #ffbf00;
+    margin-bottom: 15px;
+    margin-left:25px;
+}
+.content{
+    font-size: small;
+    margin-left: 25px;
+    color: #cdc4c4;
+    margin-right: 25px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+
+/* skills section */
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+    gap: 40px;
+    padding: 20px;
+}
+
+.item{
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid #3a3a3a;
+    background-color: #3a3a3a; 
+    transition: transform 0.3s ease, boxshadow 0.3s ease;
+    
+}
+
+.item img{
+    height: 48px;
+    width: 48px;
+    display: block;
+    margin: auto;
+    filter: invert(1%) sepia(50%) saturate(1000%) hue-rotate(350deg) brightness(110) contrast(101%);
+}
+
+.item:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 10px 5px;
+}
+
+ 
+ 
